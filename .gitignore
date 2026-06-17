@@ -1,2 +1,5 @@
 .codex_tmp_qr_pkg/
 .codex_tmp_qr_pkg_new/
+
+.tools/
+gh_2.94.0_windows_amd64.zip
