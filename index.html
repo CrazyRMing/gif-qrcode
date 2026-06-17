@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GIF QR Code</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #18202a;
+      --muted: #687385;
+      --line: #dce1e8;
+      --accent: #1769aa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    main {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0;
+    }
+
+    header {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.55rem, 3vw, 2.3rem);
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .preview,
+    .qr-panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    .preview {
+      padding: 16px;
+    }
+
+    .preview img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .qr-panel {
+      padding: 18px;
+      position: sticky;
+      top: 16px;
+    }
+
+    .qr-panel img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: contain;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 10px;
+      background: #fff;
+    }
+
+    .qr-panel h2 {
+      margin: 0 0 12px;
+      font-size: 1rem;
+      letter-spacing: 0;
+    }
+
+    .actions {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 10px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--accent);
+      color: #fff;
+      background: var(--accent);
+      text-decoration: none;
+      font-weight: 650;
+    }
+
+    a.secondary {
+      color: var(--accent);
+      background: #fff;
+    }
+
+    code {
+      overflow-wrap: anywhere;
+      color: var(--text);
+      font-size: 0.9rem;
+    }
+
+    .url {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 760px) {
+      main {
+        width: min(100% - 20px, 1120px);
+        padding: 18px 0;
+      }
+
+      header {
+        display: block;
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .qr-panel {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>GIF QR Code</h1>
+        <p>掃描 QR code 或開啟連結即可觀看 GIF 動畫。</p>
+      </div>
+    </header>
+
+    <section class="layout" aria-label="GIF 與 QR code">
+      <div class="preview">
+        <img src="assets/gifs/SSR_scan_fit_animation_residual_abs_sum_renamed.gif" alt="SSR scan fit animation">
+      </div>
+
+      <aside class="qr-panel">
+        <h2>對應 QR code</h2>
+        <img src="qr/SSR_scan_fit_animation_residual_abs_sum_renamed.png" alt="GIF QR code">
+        <div class="actions">
+          <a class="button" href="assets/gifs/SSR_scan_fit_animation_residual_abs_sum_renamed.gif">開啟 GIF</a>
+          <a class="button secondary" href="qr/SSR_scan_fit_animation_residual_abs_sum_renamed.png" download>下載 QR code</a>
+        </div>
+        <p class="url">
+          <code>https://CrazyRM.github.io/gif-qrcode/assets/gifs/SSR_scan_fit_animation_residual_abs_sum_renamed.gif</code>
+        </p>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
