@@ -14,6 +14,7 @@
 
 - 首頁: `https://CrazyRM.github.io/gif-qrcode/`
 - GIF: `https://CrazyRM.github.io/gif-qrcode/assets/gifs/SSR_scan_fit_animation_residual_abs_sum_renamed.gif`
+- 短網址: `https://tinyurl.com/27ontxae`
 
 目前 QR code 指向上面的 GIF 網址。
 
