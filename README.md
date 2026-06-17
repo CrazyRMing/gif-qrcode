@@ -10,11 +10,11 @@
 
 ## 預設網址
 
-如果 GitHub 帳號是 `CrazyRM`，repository 名稱是 `gif-qrcode`，發布後網址會是：
+如果 GitHub 帳號是 `CrazyRMing`，repository 名稱是 `gif-qrcode`，發布後網址會是：
 
-- 首頁: `https://CrazyRM.github.io/gif-qrcode/`
-- GIF: `https://CrazyRM.github.io/gif-qrcode/assets/gifs/SSR_scan_fit_animation_residual_abs_sum_renamed.gif`
-- 短網址: `https://tinyurl.com/27ontxae`
+- 首頁: `https://CrazyRMing.github.io/gif-qrcode/`
+- GIF: `https://CrazyRMing.github.io/gif-qrcode/assets/gifs/SSR_scan_fit_animation_residual_abs_sum_renamed.gif`
+- 短網址: `https://tinyurl.com/2d3ynzls`
 
 目前 QR code 指向上面的 GIF 網址。
 
